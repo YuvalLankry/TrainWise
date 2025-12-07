@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>TrainWise Client</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>TrainWise Dashboard</h1>
+
+<section>
+    <h2>Users</h2>
+
+    <div class="box">
+        <h3>Create User</h3>
+        <input id="uFullName" placeholder="Full Name">
+        <input id="uBirthYear" type="number" placeholder="Birth Year">
+        <input id="uGender" placeholder="Gender">
+        <input id="uHeight" type="number" placeholder="Height (cm)">
+        <input id="uWeight" type="number" placeholder="Weight (kg)">
+        <input id="uActivity" type="number" placeholder="Activity Level (1-3)">
+        <input id="uDeviceType" placeholder="Device Type">
+        <input id="uImageFile" type="file" accept="image/*">
+        <button id="btnCreateUser">Create User</button>
+    </div>
+
+    <div class="box">
+        <h3>Get User by ID</h3>
+        <input id="getUserId" type="number" placeholder="UserID">
+        <button id="btnGetUser">Get User</button>
+        <pre id="userResult"></pre>
+        <img id="userImage" style="max-width:150px; margin-top:10px; display:none;">
+    </div>
+</section>
+
+<hr>
+
+<section>
+    <h2>Activity Logs</h2>
+    <div class="box">
+        <h3>Add Activity Log</h3>
+        <input id="alUserID" type="number" placeholder="UserID">
+        <input id="alTypeID" type="number" placeholder="ActivityTypeID">
+        <input id="alStart" type="datetime-local">
+        <input id="alEnd" type="datetime-local">
+        <input id="alDist" type="number" placeholder="Distance KM">
+        <input id="alAvg" type="number" placeholder="Avg HR">
+        <input id="alMax" type="number" placeholder="Max HR">
+        <input id="alCal" type="number" placeholder="Calories Burned">
+        <input id="alDevice" placeholder="Source Device">
+        <button id="btnAddActivity">Add Activity</button>
+    </div>
+
+    <div class="box">
+        <h3>Get Activities by User</h3>
+        <input id="actUserId" type="number" placeholder="UserID">
+        <button id="btnGetActivities">Get Activities</button>
+        <pre id="actResult"></pre>
+    </div>
+</section>
+
+<hr>
+
+<section>
+    <h2>Daily Load</h2>
+    <div class="box">
+        <h3>Calculate Daily Load</h3>
+        <input id="dlUserId" type="number" placeholder="UserID">
+        <input id="dlDate" type="date">
+        <button id="btnCalcDaily">Calculate</button>
+        <pre id="dlResult"></pre>
+    </div>
+</section>
+
+<hr>
+
+<section>
+    <h2>Injury Reports</h2>
+    <div class="box">
+        <h3>Add Injury Report</h3>
+        <input id="irUser" type="number" placeholder="UserID">
+        <input id="irType" type="number" placeholder="InjuryTypeID">
+        <input id="irDate" type="date">
+        <input id="irSev" type="number" placeholder="Severity 1-5">
+        <input id="irNotes" placeholder="Notes">
+        <button id="btnAddInjury">Add Injury</button>
+    </div>
+
+    <div class="box">
+        <h3>Get Injuries by User</h3>
+        <input id="injUser" type="number" placeholder="UserID">
+        <button id="btnGetInjuries">Get Injuries</button>
+        <pre id="injResult"></pre>
+    </div>
+</section>
+
+<hr>
+
+<section>
+    <h2>Recommendations</h2>
+    <div class="box">
+        <h3>Add Recommendation</h3>
+        <input id="rUser" type="number" placeholder="UserID">
+        <input id="rDate" type="date">
+        <input id="rLevel" placeholder="Load Level">
+        <input id="rType" placeholder="Type">
+        <input id="rText" placeholder="Recommendation Text">
+        <button id="btnAddRec">Add Recommendation</button>
+    </div>
+
+    <div class="box">
+        <h3>Get Recommendations</h3>
+        <input id="recUser" type="number" placeholder="UserID">
+        <button id="btnGetRecs">Get</button>
+        <pre id="recResult"></pre>
+    </div>
+</section>
+
+<script type="module" src="index.js"></script>
+</body>
+</html>
